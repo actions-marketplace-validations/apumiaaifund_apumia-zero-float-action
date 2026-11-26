@@ -11,6 +11,6 @@ Deterministic CI/CD scanner for fintech, accounting, and US regulatory complianc
 ```
 
 ## Enterprise Flagship Suites
-- **APUMIA Compliance OS ($499):** https://github.iocompliance-os-demo/
-- **APUMIA DealGuard ($399):** https://github.iodeal-guard-demo/
-- **APUMIA InsureProof ($399):** https://github.ioinsure-proof-demo/
+- **APUMIA Compliance OS ($499):** https://apumiaaifund.github.io/compliance-os-demo//
+- **APUMIA DealGuard ($399):** https://apumiaaifund.github.io/deal-guard-demo//
+- **APUMIA InsureProof ($399):** https://apumiaaifund.github.io/insure-proof-demo//

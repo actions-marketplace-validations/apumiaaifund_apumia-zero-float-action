@@ -1,0 +1,21 @@
+name: "APUMIA Zero-Float & Financial Drift Auditor"
+description: "Deterministic CI/CD audit detecting IEEE 754 float64 drift in financial/regulatory code with SHA-256 Notary proof."
+author: "APUMIA AI Fund"
+branding:
+  icon: "shield"
+  color: "green"
+inputs:
+  target_path:
+    description: "Directory path to scan for floating-point financial arithmetic"
+    required: false
+    default: "."
+outputs:
+  audit_sha256:
+    description: "SHA-256 cryptographic proof digest of the Zero-Float CI scan"
+    value: ${{ steps.scan.outputs.audit_sha256 }}
+runs:
+  using: "composite"
+  steps:
+    - id: scan
+      shell: bash
+      run: python3 ${{ github.action_path }}/auditor.py "${{ inputs.target_path }}"

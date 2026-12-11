@@ -1,3 +1,5 @@
+[![M8ven Score](https://m8ven.ai/badge/mcp/apumiaaifund/apumia-zero-float-action)](https://m8ven.ai/mcp/apumiaaifund/apumia-zero-float-action?s=readme)
+
 # APUMIA Zero-Float & Financial Drift Auditor (GitHub Action)
 
 Deterministic CI/CD scanner for fintech, accounting, and US regulatory compliance repositories.
